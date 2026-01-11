@@ -1,1 +1,1 @@
-My first ROS2 project.
+My first ROS2 project to build a two-wheeler robot simulation.
